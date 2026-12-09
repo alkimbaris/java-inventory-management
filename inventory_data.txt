@@ -1,0 +1,7 @@
+5,A4 Notebook,5.0,10,Stationery
+7,Wireless Mouse,10.0,10, 
+3,Organic Green Tea,12.0,250,Food
+6,Glass Cleaner,15.0,1000,Cleaning
+1,Wireless Mouse,25.5,45,Electronics
+2,Mechanical Keyboard,85.0,26,Electronics
+4,Running Shoes,95.0,0,Clothing
